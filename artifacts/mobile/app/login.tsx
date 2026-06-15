@@ -30,7 +30,7 @@ export default function LoginScreen() {
   const handleLogin = async () => {
     await Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
     await login(username || "Jaka");
-    router.replace("/(tabs)/");
+    router.replace("/");
   };
 
   return (
@@ -49,11 +49,13 @@ export default function LoginScreen() {
         <Text style={styles.heading}>Welcome back{"\n"}to PayVora Wallet</Text>
 
         <Text style={styles.socialLabel}>Sign up with</Text>
+
         <View style={styles.socialRow}>
           <TouchableOpacity style={styles.googleBtn}>
             <GoogleIcon size={24} />
             <Text style={styles.googleText}>Google</Text>
           </TouchableOpacity>
+
           <TouchableOpacity style={styles.facebookBtn}>
             <FacebookIcon size={24} />
             <Text style={styles.facebookText}>Facebook</Text>
@@ -119,6 +121,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 33,
     alignItems: "center",
   },
+
   heading: {
     fontFamily: "Rubik_500Medium",
     fontSize: 24,
@@ -128,6 +131,7 @@ const styles = StyleSheet.create({
     color: "#2F1155",
     marginBottom: 32,
   },
+
   socialLabel: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
@@ -137,12 +141,14 @@ const styles = StyleSheet.create({
     color: "#BDBDBD",
     marginBottom: 12,
   },
+
   socialRow: {
     flexDirection: "row",
     gap: 16,
     marginBottom: 32,
     width: "100%",
   },
+
   googleBtn: {
     flex: 1,
     flexDirection: "row",
@@ -158,6 +164,7 @@ const styles = StyleSheet.create({
     shadowRadius: 12,
     elevation: 3,
   },
+
   googleText: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 16,
@@ -165,6 +172,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.08,
     color: "#BDBDBD",
   },
+
   facebookBtn: {
     flex: 1,
     flexDirection: "row",
@@ -180,6 +188,7 @@ const styles = StyleSheet.create({
     shadowRadius: 12,
     elevation: 3,
   },
+
   facebookText: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 16,
@@ -187,6 +196,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.08,
     color: "#FFFFFF",
   },
+
   inputContainer: {
     flexDirection: "row",
     alignItems: "center",
@@ -199,6 +209,7 @@ const styles = StyleSheet.create({
     marginBottom: 16,
     gap: 20,
   },
+
   input: {
     flex: 1,
     fontFamily: "Quicksand_500Medium",
@@ -207,6 +218,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.08,
     color: "#363853",
   },
+
   loginBtn: {
     backgroundColor: "#5B259F",
     borderRadius: 15,
@@ -218,6 +230,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
     marginBottom: 20,
   },
+
   loginText: {
     fontFamily: "Quicksand_700Bold",
     fontSize: 18,
@@ -225,9 +238,11 @@ const styles = StyleSheet.create({
     textAlign: "center",
     color: "#FFFFFF",
   },
+
   signupLink: {
     paddingVertical: 8,
   },
+
   signupText: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
@@ -235,8 +250,9 @@ const styles = StyleSheet.create({
     letterSpacing: 0.065,
     color: "#BDBDBD",
   },
+
   signupHighlight: {
-    color: "#5B259F",
+    color: "#6EA8FF",
     fontFamily: "Quicksand_700Bold",
     fontSize: 13,
     lineHeight: 16,

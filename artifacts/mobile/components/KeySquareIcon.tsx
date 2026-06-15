@@ -6,7 +6,10 @@ interface KeySquareIconProps {
   color?: string;
 }
 
-export function KeySquareIcon({ size = 24, color = "#828282" }: KeySquareIconProps) {
+export function KeySquareIcon({
+  size = 24,
+  color = "#828282",
+}: KeySquareIconProps) {
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
       {/* Vector 1: outer rounded square — 8.33% inset all sides = 2px */}
