@@ -46,7 +46,7 @@ export default function LoginScreen() {
         keyboardShouldPersistTaps="handled"
         showsVerticalScrollIndicator={false}
       >
-        <Text style={styles.heading}>Welcome back{"\n"}to Mabank Wallet</Text>
+        <Text style={styles.heading}>Welcome back{"\n"}to PayVora Wallet</Text>
 
         <Text style={styles.socialLabel}>Sign up with</Text>
         <View style={styles.socialRow}>
@@ -83,15 +83,26 @@ export default function LoginScreen() {
             secureTextEntry={!showPassword}
           />
           <TouchableOpacity onPress={() => setShowPassword(!showPassword)}>
-            <Feather name={showPassword ? "eye" : "eye-off"} size={18} color="#828282" />
+            <Feather
+              name={showPassword ? "eye" : "eye-off"}
+              size={18}
+              color="#828282"
+            />
           </TouchableOpacity>
         </View>
 
-        <TouchableOpacity style={styles.loginBtn} onPress={handleLogin} activeOpacity={0.85}>
+        <TouchableOpacity
+          style={styles.loginBtn}
+          onPress={handleLogin}
+          activeOpacity={0.85}
+        >
           <Text style={styles.loginText}>Login</Text>
         </TouchableOpacity>
 
-        <TouchableOpacity onPress={() => router.push("/signup")} style={styles.signupLink}>
+        <TouchableOpacity
+          onPress={() => router.push("/signup")}
+          style={styles.signupLink}
+        >
           <Text style={styles.signupText}>
             Don't have an account yet?{" "}
             <Text style={styles.signupHighlight}>Register</Text>
