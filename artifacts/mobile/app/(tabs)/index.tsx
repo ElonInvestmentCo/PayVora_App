@@ -105,7 +105,9 @@ const styles = StyleSheet.create({
   },
   walletTitle: {
     fontFamily: "Rubik_500Medium",
-    fontSize: 22,
+    fontSize: 24,
+    lineHeight: 28,
+    letterSpacing: 0.12,
     color: "#130138",
   },
   activeRow: {
@@ -122,13 +124,15 @@ const styles = StyleSheet.create({
   },
   activeText: {
     fontFamily: "Quicksand_500Medium",
-    fontSize: 13,
-    color: "#828282",
+    fontSize: 16,
+    lineHeight: 20,
+    letterSpacing: 0.08,
+    color: "#BDBDBD",
   },
   avatar: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
+    width: 56,
+    height: 56,
+    borderRadius: 28,
     backgroundColor: "#F2F2F2",
     alignItems: "center",
     justifyContent: "center",
@@ -161,6 +165,8 @@ const styles = StyleSheet.create({
   actionLabel: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
     color: "#8438FF",
   },
   sectionHeader: {
@@ -171,13 +177,18 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   sectionTitle: {
-    fontFamily: "Quicksand_700Bold",
-    fontSize: 16,
+    fontFamily: "Rubik_500Medium",
+    fontSize: 18,
+    lineHeight: 21,
+    letterSpacing: 0.09,
     color: "#130138",
   },
   viewAll: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
+    textAlign: "right",
     color: "#8438FF",
   },
   transactionList: {

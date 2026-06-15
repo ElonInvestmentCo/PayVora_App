@@ -100,16 +100,16 @@ const styles = StyleSheet.create({
     gap: 16,
   },
   label: {
-    fontFamily: "Quicksand_500Medium",
-    fontSize: 11,
-    color: "rgba(255,255,255,0.7)",
-    letterSpacing: 0.5,
+    fontFamily: "Quicksand_700Bold",
+    fontSize: 16,
+    lineHeight: 20,
+    color: "#FFFFFF",
   },
   balance: {
     fontFamily: "Quicksand_700Bold",
-    fontSize: 20,
+    fontSize: 24,
+    lineHeight: 30,
     color: "#FFFFFF",
-    marginTop: 2,
   },
   divider: {
     width: 1,
@@ -118,9 +118,9 @@ const styles = StyleSheet.create({
   },
   cardName: {
     fontFamily: "Quicksand_700Bold",
-    fontSize: 18,
+    fontSize: 24,
+    lineHeight: 30,
     color: "#FFFFFF",
-    marginTop: 2,
   },
   chipRow: {
     flexDirection: "row",

@@ -41,14 +41,14 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   logoContainer: {
-    width: 40,
-    height: 40,
+    width: 39,
+    height: 39,
     borderRadius: 20,
     justifyContent: "center",
     alignItems: "center",
   },
   logoText: {
-    fontSize: 11,
+    fontSize: 12,
     fontFamily: "Quicksand_700Bold",
   },
   info: {
@@ -56,23 +56,27 @@ const styles = StyleSheet.create({
   },
   name: {
     fontFamily: "Rubik_400Regular",
-    fontSize: 15,
+    fontSize: 16,
+    lineHeight: 19,
     color: "#000000",
   },
   category: {
     fontFamily: "Quicksand_500Medium",
-    fontSize: 12,
+    fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
     color: "#BDBDBD",
-    marginTop: 1,
   },
   amount: {
     fontFamily: "Rubik_400Regular",
-    fontSize: 15,
+    fontSize: 16,
+    lineHeight: 19,
+    textAlign: "right",
   },
   income: {
     color: "#56BE15",
   },
   expense: {
-    color: "#000000",
+    color: "#363853",
   },
 });
