@@ -1,0 +1,566 @@
+/* Vector 2 */
+
+position: absolute;
+width: 291.5px;
+height: 111px;
+left: 43px;
+top: 142px;
+
+background: linear-gradient(160.59deg, rgba(132, 56, 255, 0.5) 14.1%, rgba(255, 255, 255, 0) 92.43%);
+
+
+/* Income Stats */
+
+position: absolute;
+width: 117px;
+height: 21px;
+left: 33px;
+top: 56px;
+
+/* Heading M */
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 21px;
+letter-spacing: 0.005em;
+
+color: #130138;
+
+
+/* Group 33511 */
+
+position: absolute;
+width: 81px;
+height: 20px;
+left: 255px;
+top: 89px;
+
+
+
+/* Oct - Feb */
+
+position: absolute;
+width: 58px;
+height: 16px;
+left: 255px;
+top: 90px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+text-align: center;
+letter-spacing: 0.005em;
+
+/* Darkest Gray */
+color: #60708F;
+
+
+
+/* Iconly/Bold/Arrow - Left 2 */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 316px;
+top: 89px;
+
+transform: rotate(-90deg);
+
+
+/* Iconly/Bold/Arrow - Left 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+transform: rotate(-90deg);
+
+
+/* Arrow - Left 2 */
+
+position: absolute;
+width: 8.33px;
+height: 10px;
+left: 5px;
+top: 5.83px;
+
+transform: rotate(-90deg);
+
+
+/* Arrow - Left 2 */
+
+position: absolute;
+left: 25%;
+right: 33.33%;
+top: 29.17%;
+bottom: 20.83%;
+
+/* Darkest Gray */
+background: #60708F;
+transform: rotate(-90deg);
+
+
+/* Group 33516 */
+
+position: absolute;
+width: 295px;
+height: 159px;
+left: 40px;
+top: 142px;
+
+
+
+/* Group 33508 */
+
+position: absolute;
+width: 295px;
+height: 16px;
+left: 40px;
+top: 285px;
+
+
+
+/* Oct */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 40px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Nov */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 101.82px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Dec */
+
+position: absolute;
+width: 28.2px;
+height: 16px;
+left: 172.32px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Darkest Gray */
+color: #60708F;
+
+
+
+/* Jan */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 240.64px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Feb */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 307.89px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Group 33515 */
+
+position: absolute;
+width: 291.5px;
+height: 111px;
+left: 43px;
+top: 142px;
+
+
+
+/* Vector 1 */
+
+position: absolute;
+width: 291.5px;
+height: 87.1px;
+left: 43px;
+top: 142px;
+
+/* Purple */
+border: 2px solid #8438FF;
+
+
+/* Vector 2 */
+
+position: absolute;
+width: 291.5px;
+height: 111px;
+left: 43px;
+top: 142px;
+
+background: linear-gradient(160.59deg, rgba(132, 56, 255, 0.5) 14.1%, rgba(255, 255, 255, 0) 92.43%);
+
+
+/* Ellipse 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10px;
+height: 10px;
+left: 178.5px;
+top: 185px;
+
+/* Purple */
+background: #8438FF;
+border: 1px solid #FFFFFF;
+
+
+/* Group 33514 */
+
+position: absolute;
+width: 60.3px;
+height: 37px;
+left: 153.5px;
+top: 142px;
+
+
+
+/* Group 33509 */
+
+position: absolute;
+width: 60.3px;
+height: 37px;
+left: 153.5px;
+top: 142px;
+
+
+
+/* Rectangle 1047 */
+
+position: absolute;
+width: 60.3px;
+height: 28.78px;
+left: 153.5px;
+top: 142px;
+
+/* Purple */
+background: #8438FF;
+border-radius: 7px;
+
+
+/* Polygon 1 */
+
+position: absolute;
+width: 15.07px;
+height: 15.07px;
+left: 175.43px;
+top: 163.93px;
+
+/* Purple */
+background: #8438FF;
+border-radius: 1.6px;
+transform: rotate(-180deg);
+
+
+/* Group 33516 */
+
+position: absolute;
+width: 295px;
+height: 159px;
+left: 40px;
+top: 142px;
+
+
+
+/* Group 33508 */
+
+position: absolute;
+width: 295px;
+height: 16px;
+left: 40px;
+top: 285px;
+
+
+
+/* Oct */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 40px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Nov */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 101.82px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Dec */
+
+position: absolute;
+width: 28.2px;
+height: 16px;
+left: 172.32px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Darkest Gray */
+color: #60708F;
+
+
+
+/* Jan */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 240.64px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Feb */
+
+position: absolute;
+width: 27.11px;
+height: 16px;
+left: 307.89px;
+top: 285px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Dark Gray */
+color: #8B98B1;
+
+
+
+/* Group 33515 */
+
+position: absolute;
+width: 291.5px;
+height: 111px;
+left: 43px;
+top: 142px;
+
+
+
+/* Vector 1 */
+
+position: absolute;
+width: 291.5px;
+height: 87.1px;
+left: 43px;
+top: 142px;
+
+/* Purple */
+border: 2px solid #8438FF;
+
+
+/* Vector 2 */
+
+position: absolute;
+width: 291.5px;
+height: 111px;
+left: 43px;
+top: 142px;
+
+background: linear-gradient(160.59deg, rgba(132, 56, 255, 0.5) 14.1%, rgba(255, 255, 255, 0) 92.43%);
+
+
+/* Ellipse 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10px;
+height: 10px;
+left: 178.5px;
+top: 185px;
+
+/* Purple */
+background: #8438FF;
+border: 1px solid #FFFFFF;
+
+
+/* Group 33514 */
+
+position: absolute;
+width: 60.3px;
+height: 37px;
+left: 153.5px;
+top: 142px;
+
+
+
+/* Group 33509 */
+
+position: absolute;
+width: 60.3px;
+height: 37px;
+left: 153.5px;
+top: 142px;
+
+
+
+/* Rectangle 1047 */
+
+position: absolute;
+width: 60.3px;
+height: 28.78px;
+left: 153.5px;
+top: 142px;
+
+/* Purple */
+background: #8438FF;
+border-radius: 7px;
+
+
+/* Polygon 1 */
+
+position: absolute;
+width: 15.07px;
+height: 15.07px;
+left: 175.43px;
+top: 163.93px;
+
+/* Purple */
+background: #8438FF;
+border-radius: 1.6px;
+transform: rotate(-180deg);
+
+
+/* $ 13.248 */
+
+position: absolute;
+width: 150px;
+height: 43px;
+left: 113px;
+top: 376px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 500;
+font-size: 36px;
+line-height: 43px;
+/* identical to box height */
+
+/* Purple */
+color: #9038FF;
+
