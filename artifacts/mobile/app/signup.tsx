@@ -16,6 +16,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { FacebookIcon } from "@/components/FacebookIcon";
 import { GoogleIcon } from "@/components/GoogleIcon";
+import { ProfileIcon } from "@/components/ProfileIcon";
 import { useWallet } from "@/context/WalletContext";
 
 export default function SignUpScreen() {
@@ -62,11 +63,11 @@ export default function SignUpScreen() {
         </View>
 
         <View style={styles.inputContainer}>
-          <Feather name="user" size={20} color="#828282" />
+          <ProfileIcon size={24} color="#828282" strokeWidth={1.5} />
           <TextInput
             style={styles.input}
             placeholder="Username"
-            placeholderTextColor="#BDBDBD"
+            placeholderTextColor="#828282"
             value={username}
             onChangeText={setUsername}
             autoCapitalize="none"
@@ -196,16 +197,19 @@ const styles = StyleSheet.create({
     alignItems: "center",
     backgroundColor: "#F2F2F2",
     borderRadius: 15,
-    paddingHorizontal: 20,
+    paddingLeft: 20,
+    paddingRight: 16,
     height: 54,
     width: "100%",
     marginBottom: 16,
-    gap: 14,
+    gap: 20,
   },
   input: {
     flex: 1,
     fontFamily: "Quicksand_500Medium",
     fontSize: 16,
+    lineHeight: 20,
+    letterSpacing: 0.08,
     color: "#363853",
   },
   registerBtn: {
