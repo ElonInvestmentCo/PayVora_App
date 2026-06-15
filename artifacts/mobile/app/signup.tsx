@@ -18,6 +18,7 @@ import { FacebookIcon } from "@/components/FacebookIcon";
 import { GoogleIcon } from "@/components/GoogleIcon";
 import { KeySquareIcon } from "@/components/KeySquareIcon";
 import { ProfileIcon } from "@/components/ProfileIcon";
+import { SmsIcon } from "@/components/SmsIcon";
 import { useWallet } from "@/context/WalletContext";
 
 export default function SignUpScreen() {
@@ -76,11 +77,11 @@ export default function SignUpScreen() {
         </View>
 
         <View style={styles.inputContainer}>
-          <Feather name="mail" size={20} color="#828282" />
+          <SmsIcon size={24} color="#828282" />
           <TextInput
             style={styles.input}
             placeholder="Email"
-            placeholderTextColor="#BDBDBD"
+            placeholderTextColor="#828282"
             value={email}
             onChangeText={setEmail}
             keyboardType="email-address"
@@ -127,14 +128,18 @@ const styles = StyleSheet.create({
   heading: {
     fontFamily: "Rubik_500Medium",
     fontSize: 24,
-    lineHeight: 32,
+    lineHeight: 28,
     textAlign: "center",
+    letterSpacing: 0.12,
     color: "#2F1155",
     marginBottom: 32,
   },
   socialLabel: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
+    lineHeight: 16,
+    textAlign: "center",
+    letterSpacing: 0.065,
     color: "#BDBDBD",
     marginBottom: 12,
   },
@@ -216,16 +221,19 @@ const styles = StyleSheet.create({
   registerBtn: {
     backgroundColor: "#5B259F",
     borderRadius: 15,
-    height: 63,
     width: 193,
     alignItems: "center",
     justifyContent: "center",
+    paddingVertical: 20,
+    paddingHorizontal: 60,
     marginTop: 8,
     marginBottom: 20,
   },
   registerText: {
     fontFamily: "Quicksand_700Bold",
     fontSize: 18,
+    lineHeight: 22,
+    textAlign: "center",
     color: "#FFFFFF",
   },
   loginLink: {

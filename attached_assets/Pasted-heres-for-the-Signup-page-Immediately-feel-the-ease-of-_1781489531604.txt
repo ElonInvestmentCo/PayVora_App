@@ -1,0 +1,521 @@
+heres for the Signup page:
+
+/* Immediately feel the ease of transacting just by registering */
+
+position: absolute;
+width: 282px;
+height: 84px;
+left: 46px;
+top: 90px;
+
+/* Heading L */
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 28px;
+text-align: center;
+letter-spacing: 0.005em;
+
+/* Dark Purple 1 */
+color: #2F1155;
+
+/* Sign up with */
+
+position: absolute;
+width: 75px;
+height: 16px;
+left: 151px;
+top: 238px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+text-align: center;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 15px 202px 15px 20px;
+gap: 20px;
+
+position: absolute;
+width: 310px;
+height: 54px;
+left: 32px;
+top: 448px;
+
+/* Gray 6 */
+background: #F2F2F2;
+border-radius: 15px;
+
+/* vuesax/linear/sms */
+
+width: 24px;
+height: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* vuesax/linear/sms */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 0px;
+top: 0px;
+
+/* sms */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 14.58%;
+bottom: 14.58%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 29.17%;
+right: 29.17%;
+top: 37.5%;
+bottom: 49.52%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+
+/* Email */
+
+width: 42px;
+height: 20px;
+
+/* Text M /
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 20px;
+/ identical to box height */
+letter-spacing: 0.005em;
+
+/* Gray 3 */
+color: #828282;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* Email */
+
+width: 42px;
+height: 20px;
+
+/* Text M /
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 20px;
+/ identical to box height */
+letter-spacing: 0.005em;
+
+/* Gray 3 */
+color: #828282;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* vuesax/linear/sms */
+
+width: 24px;
+height: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* vuesax/linear/sms */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 0px;
+top: 0px;
+
+/* sms */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 14.58%;
+bottom: 14.58%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 29.17%;
+right: 29.17%;
+top: 37.5%;
+bottom: 49.52%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+
+/* Frame 17 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 15px 202px 15px 20px;
+gap: 20px;
+
+position: absolute;
+width: 310px;
+height: 54px;
+left: 32px;
+top: 522px;
+
+/* Gray 6 */
+background: #F2F2F2;
+border-radius: 15px;
+
+/* vuesax/linear/key-square */
+
+width: 24px;
+height: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* vuesax/linear/key-square */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 0px;
+top: 0px;
+
+/* key-square */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 0px;
+top: 0px;
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 27.09%;
+right: 27.1%;
+top: 27.15%;
+bottom: 27.09%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 40%;
+right: 56.46%;
+top: 64.25%;
+bottom: 32.17%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 53.75%;
+right: 42.09%;
+top: 42.5%;
+bottom: 53.33%;
+
+/* Gray 3 */
+border: 2px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 74px;
+height: 20px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* Password */
+
+width: 74px;
+height: 20px;
+
+/* Text M /
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 20px;
+/ identical to box height */
+letter-spacing: 0.005em;
+
+/* Gray 3 */
+color: #828282;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* vuesax/linear/key-square */
+
+width: 24px;
+height: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* vuesax/linear/key-square */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 0px;
+top: 0px;
+
+/* key-square */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 0px;
+top: 0px;
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 27.09%;
+right: 27.1%;
+top: 27.15%;
+bottom: 27.09%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 40%;
+right: 56.46%;
+top: 64.25%;
+bottom: 32.17%;
+
+/* Gray 3 */
+border: 1.5px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 53.75%;
+right: 42.09%;
+top: 42.5%;
+bottom: 53.33%;
+
+/* Gray 3 */
+border: 2px solid #828282;
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 74px;
+height: 20px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* Password */
+
+width: 74px;
+height: 20px;
+
+/* Text M /
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 20px;
+/ identical to box height */
+letter-spacing: 0.005em;
+
+/* Gray 3 */
+color: #828282;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* Frame 19 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 20px 60px;
+gap: 10px;
+
+position: absolute;
+width: 193px;
+height: 63px;
+left: 91px;
+top: 636px;
+
+/* Dark Purple 2 */
+background: #5B259F;
+border-radius: 15px;
+
+/* Register */
+
+width: 73px;
+height: 23px;
+
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+text-align: center;
+
+color: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
