@@ -14,6 +14,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { FacebookIcon } from "@/components/FacebookIcon";
 import { GoogleIcon } from "@/components/GoogleIcon";
 import { useWallet } from "@/context/WalletContext";
 
@@ -55,9 +56,7 @@ export default function SignUpScreen() {
             <Text style={styles.googleText}>Google</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.facebookBtn}>
-            <View style={styles.fbIconContainer}>
-              <Text style={styles.fbLetter}>f</Text>
-            </View>
+            <FacebookIcon size={24} />
             <Text style={styles.facebookText}>Facebook</Text>
           </TouchableOpacity>
         </View>
@@ -174,26 +173,22 @@ const styles = StyleSheet.create({
     borderRadius: 15,
     height: 60,
     gap: 8,
-    shadowColor: "#000",
+    shadowColor: "#000000",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
-    shadowRadius: 6,
+    shadowRadius: 12,
     elevation: 3,
   },
-  fbIconContainer: {
-    width: 24,
-    height: 24,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  fbLetter: {
+  _unused_fbLetter: {
     color: "#FFFFFF",
     fontSize: 18,
     fontFamily: "Rubik_700Bold",
   },
   facebookText: {
     fontFamily: "Quicksand_500Medium",
-    fontSize: 15,
+    fontSize: 16,
+    lineHeight: 20,
+    letterSpacing: 0.08,
     color: "#FFFFFF",
   },
   inputContainer: {
