@@ -16,6 +16,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { FacebookIcon } from "@/components/FacebookIcon";
 import { GoogleIcon } from "@/components/GoogleIcon";
+import { KeySquareIcon } from "@/components/KeySquareIcon";
 import { ProfileIcon } from "@/components/ProfileIcon";
 import { useWallet } from "@/context/WalletContext";
 
@@ -72,11 +73,11 @@ export default function LoginScreen() {
         </View>
 
         <View style={styles.inputContainer}>
-          <Feather name="key" size={20} color="#828282" />
+          <KeySquareIcon size={24} color="#828282" />
           <TextInput
             style={styles.input}
             placeholder="Password"
-            placeholderTextColor="#BDBDBD"
+            placeholderTextColor="#828282"
             value={password}
             onChangeText={setPassword}
             secureTextEntry={!showPassword}
