@@ -1,6 +1,4 @@
-import { Feather } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
-import { LinearGradient } from "expo-linear-gradient";
 import { router } from "expo-router";
 import React from "react";
 import {
@@ -11,6 +9,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { ArrowCircleLeftIcon } from "@/components/ArrowCircleLeftIcon";
 import { useWallet } from "@/context/WalletContext";
 
 export default function AddCardScreen() {
@@ -26,18 +25,13 @@ export default function AddCardScreen() {
   return (
     <View style={[styles.container, { paddingTop: insets.top + 20 }]}>
       <TouchableOpacity style={styles.backBtn} onPress={() => router.back()}>
-        <Feather name="arrow-left-circle" size={32} color="#45197D" />
+        <ArrowCircleLeftIcon size={36} color="#45197D" />
       </TouchableOpacity>
 
       <Text style={styles.title}>Add card</Text>
 
       <View style={styles.cardWrapper}>
-        <LinearGradient
-          colors={["#6E34B8", "#45197D"]}
-          style={styles.card}
-          start={{ x: 0.2, y: 0 }}
-          end={{ x: 1, y: 1 }}
-        >
+        <View style={styles.card}>
           <View style={styles.ellipse1} />
           <View style={styles.ellipse2} />
           <View style={styles.ellipse3} />
@@ -48,7 +42,7 @@ export default function AddCardScreen() {
             </View>
             <Text style={styles.visaText}>VISA</Text>
           </View>
-        </LinearGradient>
+        </View>
         <View style={styles.cardShadow} />
       </View>
 
@@ -77,6 +71,8 @@ const styles = StyleSheet.create({
   title: {
     fontFamily: "Rubik_500Medium",
     fontSize: 24,
+    lineHeight: 28,
+    letterSpacing: 0.12,
     color: "#130138",
     marginBottom: 40,
   },
@@ -92,6 +88,7 @@ const styles = StyleSheet.create({
     position: "relative",
     padding: 24,
     justifyContent: "flex-end",
+    backgroundColor: "#6E34B8",
   },
   ellipse1: {
     position: "absolute",
@@ -129,16 +126,17 @@ const styles = StyleSheet.create({
   },
   chip: {
     width: 35,
-    height: 26,
+    height: 40,
     backgroundColor: "#FFD686",
     borderRadius: 6,
     justifyContent: "center",
     alignItems: "center",
   },
   chipLine: {
-    width: 1.5,
-    height: 26,
-    backgroundColor: "rgba(69,25,125,0.5)",
+    width: 2,
+    height: 40,
+    backgroundColor: "#45197D",
+    opacity: 0.4,
   },
   visaText: {
     fontFamily: "Quicksand_700Bold",
@@ -159,10 +157,11 @@ const styles = StyleSheet.create({
   },
   description: {
     fontFamily: "Quicksand_500Medium",
-    fontSize: 15,
+    fontSize: 16,
+    lineHeight: 20,
     textAlign: "center",
+    letterSpacing: 0.08,
     color: "#000000",
-    lineHeight: 22,
     marginBottom: 32,
     paddingHorizontal: 20,
   },

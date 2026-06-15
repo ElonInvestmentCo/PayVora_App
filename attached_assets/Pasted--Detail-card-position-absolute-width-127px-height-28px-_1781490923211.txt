@@ -1,0 +1,216 @@
+/* Detail card */
+
+position: absolute;
+width: 127px;
+height: 28px;
+left: 124px;
+top: 103px;
+
+/* Heading L */
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 28px;
+text-align: center;
+letter-spacing: 0.005em;
+
+color: #130138;
+
+
+
+/* Group 33523 */
+
+position: absolute;
+width: 311px;
+height: 219.53px;
+left: 32px;
+top: 183px;
+
+transform: rotate(-180deg);
+
+
+/* Group 33522 */
+
+position: absolute;
+left: 0%;
+right: 29.41%;
+top: 0%;
+bottom: -41.67%;
+
+transform: rotate(90deg);
+
+
+/* Rectangle 1 */
+
+position: absolute;
+left: 0%;
+right: 29.41%;
+top: 0%;
+bottom: -41.67%;
+
+background: #45197D;
+border-radius: 45.7353px;
+transform: rotate(90deg);
+
+
+/* Mask Group */
+
+position: absolute;
+left: 0%;
+right: 29.41%;
+top: 0%;
+bottom: -41.67%;
+
+transform: rotate(90deg);
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 29.41%;
+top: 0%;
+bottom: -41.67%;
+
+/* Dark Purple 2 */
+background: #5B259F;
+border-radius: 45.7353px;
+transform: rotate(90deg);
+
+
+/* Ellipse 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: -16.18%;
+right: 66.18%;
+top: 45%;
+bottom: -15.83%;
+
+/* Pink */
+border: 3.65882px solid #D71CDB;
+transform: rotate(90deg);
+
+
+/* Ellipse 6 */
+
+position: absolute;
+left: 69.12%;
+right: -8.36%;
+top: -7.08%;
+bottom: 51.49%;
+
+/* Dark Purple 3 */
+background: #6E34B8;
+transform: rotate(90deg);
+
+
+/* Ellipse 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 83.53%;
+right: -7.35%;
+top: 73.33%;
+bottom: -7.08%;
+
+/* Purple */
+border: 3.65882px solid #9038FF;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 8.03%;
+right: 72.78%;
+top: 71.1%;
+bottom: 20.57%;
+
+background: #FFFFFF;
+
+
+/* Group 17 */
+
+position: absolute;
+left: 74.28%;
+right: 15.43%;
+top: 23.23%;
+bottom: 60.1%;
+
+transform: rotate(90deg);
+
+
+/* Rectangle 34 */
+
+position: absolute;
+left: 74.28%;
+right: 15.43%;
+top: 23.23%;
+bottom: 60.1%;
+
+background: #FFD686;
+border-radius: 5.48824px;
+transform: rotate(90deg);
+
+
+/* Vector 23 */
+
+position: absolute;
+left: 74.28%;
+right: 23.14%;
+top: 28.06%;
+bottom: 55.27%;
+
+border: 1.82941px solid #45197D;
+transform: rotate(90deg);
+
+
+/* Group 17 */
+
+position: absolute;
+left: 74.28%;
+right: 15.43%;
+top: 23.23%;
+bottom: 60.1%;
+
+transform: rotate(90deg);
+
+
+/* Rectangle 34 */
+
+position: absolute;
+left: 74.28%;
+right: 15.43%;
+top: 23.23%;
+bottom: 60.1%;
+
+background: #FFD686;
+border-radius: 5.48824px;
+transform: rotate(90deg);
+
+
+/* Vector 23 */
+
+position: absolute;
+left: 74.28%;
+right: 23.14%;
+top: 28.06%;
+bottom: 55.27%;
+
+border: 1.82941px solid #45197D;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 8.03%;
+right: 72.78%;
+top: 71.1%;
+bottom: 20.57%;
+
+background: #FFFFFF;
