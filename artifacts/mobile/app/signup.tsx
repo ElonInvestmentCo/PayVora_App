@@ -14,6 +14,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { GoogleIcon } from "@/components/GoogleIcon";
 import { useWallet } from "@/context/WalletContext";
 
 export default function SignUpScreen() {
@@ -50,7 +51,7 @@ export default function SignUpScreen() {
         <Text style={styles.socialLabel}>Sign up with</Text>
         <View style={styles.socialRow}>
           <TouchableOpacity style={styles.googleBtn}>
-            <Feather name="globe" size={22} color="#BDBDBD" />
+            <GoogleIcon size={24} />
             <Text style={styles.googleText}>Google</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.facebookBtn}>
@@ -151,15 +152,17 @@ const styles = StyleSheet.create({
     borderRadius: 15,
     height: 60,
     gap: 8,
-    shadowColor: "#000",
+    shadowColor: "#000000",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
-    shadowRadius: 6,
+    shadowRadius: 12,
     elevation: 3,
   },
   googleText: {
     fontFamily: "Quicksand_500Medium",
-    fontSize: 15,
+    fontSize: 16,
+    lineHeight: 20,
+    letterSpacing: 0.08,
     color: "#BDBDBD",
   },
   facebookBtn: {

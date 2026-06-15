@@ -14,6 +14,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { GoogleIcon } from "@/components/GoogleIcon";
 import { useWallet } from "@/context/WalletContext";
 
 export default function LoginScreen() {
@@ -47,12 +48,7 @@ export default function LoginScreen() {
         <Text style={styles.socialLabel}>Sign up with</Text>
         <View style={styles.socialRow}>
           <TouchableOpacity style={styles.googleBtn}>
-            <View style={styles.googleIcon}>
-              <View style={[styles.googleSegment, { backgroundColor: "#4285F4", top: 0, right: 0, width: "50%", height: "60%" }]} />
-              <View style={[styles.googleSegment, { backgroundColor: "#34A853", bottom: 0, left: 0, width: "55%", height: "45%" }]} />
-              <View style={[styles.googleSegment, { backgroundColor: "#FBBC05", top: 0, left: 0, width: "35%", height: "70%" }]} />
-              <View style={[styles.googleSegment, { backgroundColor: "#EB4335", top: 0, right: "20%", width: "40%", height: "45%" }]} />
-            </View>
+            <GoogleIcon size={24} />
             <Text style={styles.googleText}>Google</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.facebookBtn}>
@@ -140,24 +136,17 @@ const styles = StyleSheet.create({
     borderRadius: 15,
     height: 60,
     gap: 8,
-    shadowColor: "#000",
+    shadowColor: "#000000",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
-    shadowRadius: 6,
+    shadowRadius: 12,
     elevation: 3,
-  },
-  googleIcon: {
-    width: 24,
-    height: 24,
-    position: "relative",
-    overflow: "hidden",
-  },
-  googleSegment: {
-    position: "absolute",
   },
   googleText: {
     fontFamily: "Quicksand_500Medium",
-    fontSize: 15,
+    fontSize: 16,
+    lineHeight: 20,
+    letterSpacing: 0.08,
     color: "#BDBDBD",
   },
   facebookBtn: {
