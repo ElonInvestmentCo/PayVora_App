@@ -1,0 +1,3120 @@
+/* Wallet */
+
+position: absolute;
+width: 71px;
+height: 28px;
+left: 33px;
+top: 72px;
+
+/* Heading L */
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 28px;
+letter-spacing: 0.005em;
+
+color: #130138;
+
+
+
+/* Active */
+
+position: absolute;
+width: 47px;
+height: 20px;
+left: 33px;
+top: 104px;
+
+/* Text M */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 20px;
+/* identical to box height */
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+
+/* Profile Picture */
+
+position: absolute;
+width: 56px;
+height: 56px;
+left: 287px;
+top: 66px;
+
+background: url(.png);
+
+
+
+/* Info Section  */
+
+position: absolute;
+width: 310px;
+height: 140px;
+left: 33px;
+top: 164px;
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #5B259F;
+border-radius: 50px;
+
+
+/* Ellipse 3 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 68.06%;
+right: -14.19%;
+top: 39.29%;
+bottom: -41.43%;
+
+/* Purple */
+border: 3px solid #9038FF;
+
+
+/* Ellipse 4 */
+
+position: absolute;
+left: 3.23%;
+right: 79.35%;
+top: -19.29%;
+bottom: 80.71%;
+
+background: #6E34B8;
+
+
+
+
+/* Balance */
+
+position: absolute;
+width: 63px;
+height: 20px;
+left: 77px;
+top: 209px;
+
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 20px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+
+/* $ 1.234 */
+
+position: absolute;
+width: 79px;
+height: 30px;
+left: 77px;
+top: 230px;
+
+/* Text L */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Card */
+
+position: absolute;
+width: 37px;
+height: 20px;
+left: 219px;
+top: 209px;
+
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 20px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+
+/* PayVora */
+
+position: absolute;
+width: 93px;
+height: 30px;
+left: 219px;
+top: 230px;
+
+/* Text L */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+
+/* Featured Section */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 29px;
+
+position: absolute;
+width: 292px;
+height: 80px;
+left: 41px;
+top: 345px;
+
+
+
+/* Group 4 */
+
+width: 53px;
+height: 80px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Transfer */
+
+position: absolute;
+width: 53px;
+height: 16px;
+left: 0px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+
+/* vuesax/linear/convert */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/convert */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* convert */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25.76%;
+right: 25.73%;
+top: 25.76%;
+bottom: 25.73%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 35.75%;
+right: 44.36%;
+top: 30.61%;
+bottom: 49.5%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.36%;
+right: 35.75%;
+top: 49.53%;
+bottom: 30.61%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+/* Group 3 */
+
+width: 56px;
+height: 80px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Payment */
+
+position: absolute;
+width: 56px;
+height: 16px;
+left: 82px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+
+/* vuesax/linear/export */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 83px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/export */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* export */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 26.86%;
+right: 26.89%;
+top: 42.47%;
+bottom: 26.91%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 29.63%;
+bottom: 42.71%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.86%;
+right: 41.86%;
+top: 26.91%;
+bottom: 64.95%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+/* Group 2 */
+
+width: 48px;
+height: 80px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Payout */
+
+position: absolute;
+width: 44px;
+height: 16px;
+left: 171px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+
+/* vuesax/linear/money-send */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 167px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/money-send */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 43.92%;
+right: 43.9%;
+top: 39.06%;
+bottom: 39.06%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 43.92%;
+right: 43.9%;
+top: 41.47%;
+bottom: 41.49%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 39.06%;
+bottom: 39.06%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 25.69%;
+right: 25.69%;
+top: 25.69%;
+bottom: 25.69%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 64.58%;
+right: 25.69%;
+top: 25.69%;
+bottom: 64.58%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 62.15%;
+right: 25.69%;
+top: 25.69%;
+bottom: 62.15%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+
+
+/* Group 1 */
+
+width: 48px;
+height: 80px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Top up */
+
+position: absolute;
+width: 42px;
+height: 16px;
+left: 249px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+
+/* vuesax/linear/add-circle */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 244px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/add-circle */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* add-circle */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25.69%;
+right: 25.69%;
+top: 25.69%;
+bottom: 25.69%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 40.28%;
+right: 40.28%;
+top: 50%;
+bottom: 50%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 40.28%;
+bottom: 40.28%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+
+
+
+/* vuesax/linear/export */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 83px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/export */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* export */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 26.86%;
+right: 26.89%;
+top: 42.47%;
+bottom: 26.91%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 29.63%;
+bottom: 42.71%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.86%;
+right: 41.86%;
+top: 26.91%;
+bottom: 64.95%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+/* vuesax/linear/convert */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/convert */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* convert */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25.76%;
+right: 25.73%;
+top: 25.76%;
+bottom: 25.73%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 35.75%;
+right: 44.36%;
+top: 30.61%;
+bottom: 49.5%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.36%;
+right: 35.75%;
+top: 49.53%;
+bottom: 30.61%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+
+/* vuesax/linear/money-send */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 167px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/money-send */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 43.92%;
+right: 43.9%;
+top: 39.06%;
+bottom: 39.06%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 43.92%;
+right: 43.9%;
+top: 41.47%;
+bottom: 41.49%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 39.06%;
+bottom: 39.06%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 25.69%;
+right: 25.69%;
+top: 25.69%;
+bottom: 25.69%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 64.58%;
+right: 25.69%;
+top: 25.69%;
+bottom: 64.58%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 62.15%;
+right: 25.69%;
+top: 25.69%;
+bottom: 62.15%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+
+
+/* vuesax/linear/add-circle */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 244px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 12px rgba(39, 34, 70, 0.1);
+border-radius: 20px;
+
+
+/* vuesax/linear/add-circle */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* add-circle */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25.69%;
+right: 25.69%;
+top: 25.69%;
+bottom: 25.69%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 40.28%;
+right: 40.28%;
+top: 50%;
+bottom: 50%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 40.28%;
+bottom: 40.28%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+
+
+
+/* vuesax/linear/convert */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* convert */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25.76%;
+right: 25.73%;
+top: 25.76%;
+bottom: 25.73%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 35.75%;
+right: 44.36%;
+top: 30.61%;
+bottom: 49.5%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.36%;
+right: 35.75%;
+top: 49.53%;
+bottom: 30.61%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+
+/* vuesax/linear/export */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* export */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 26.86%;
+right: 26.89%;
+top: 42.47%;
+bottom: 26.91%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 29.63%;
+bottom: 42.71%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.86%;
+right: 41.86%;
+top: 26.91%;
+bottom: 64.95%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+
+/* vuesax/linear/money-send */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 43.92%;
+right: 43.9%;
+top: 39.06%;
+bottom: 39.06%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 43.92%;
+right: 43.9%;
+top: 41.47%;
+bottom: 41.49%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 39.06%;
+bottom: 39.06%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 25.69%;
+right: 25.69%;
+top: 25.69%;
+bottom: 25.69%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 64.58%;
+right: 25.69%;
+top: 25.69%;
+bottom: 64.58%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 62.15%;
+right: 25.69%;
+top: 25.69%;
+bottom: 62.15%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+
+
+
+/* vuesax/linear/add-circle */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* add-circle */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 10px;
+top: 10px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25.69%;
+right: 25.69%;
+top: 25.69%;
+bottom: 25.69%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 40.28%;
+right: 40.28%;
+top: 50%;
+bottom: 50%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 50%;
+top: 40.28%;
+bottom: 40.28%;
+
+border: 1.5px solid #2F1155;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+opacity: 0;
+
+
+/* Transfer */
+
+position: absolute;
+width: 53px;
+height: 16px;
+left: 0px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+/* Payment */
+
+position: absolute;
+width: 56px;
+height: 16px;
+left: 82px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+/* Payout */
+
+position: absolute;
+width: 44px;
+height: 16px;
+left: 171px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+
+/* Top up */
+
+position: absolute;
+width: 42px;
+height: 16px;
+left: 249px;
+top: 64px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+
+/* Last Transaction */
+
+position: absolute;
+width: 147px;
+height: 21px;
+left: 33px;
+top: 469px;
+
+/* Heading M */
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 21px;
+letter-spacing: 0.005em;
+
+color: #130138;
+
+
+
+/* View All */
+
+position: absolute;
+width: 48px;
+height: 16px;
+left: 295px;
+top: 472px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+text-align: right;
+letter-spacing: 0.005em;
+
+color: #8438FF;
+
+
+/* Group 12 */
+
+position: absolute;
+width: 39px;
+height: 39px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 0%;
+bottom: 75.16%;
+
+background: #0F0303;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* netflix */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 8px;
+top: 8px;
+
+
+
+/* vector */
+
+position: absolute;
+left: 53.7%;
+right: 22.12%;
+top: 6.51%;
+bottom: 6.44%;
+
+background: linear-gradient(212.32deg, #B20610 31.46%, #B20610 47%, #590004 92.16%);
+
+
+/* vector */
+
+position: absolute;
+left: 22.11%;
+right: 53.31%;
+top: 6.44%;
+bottom: 6.44%;
+
+background: linear-gradient(33.02deg, #B20610 31.89%, #B20610 48.63%, #590004 97.3%);
+
+
+/* vector */
+
+position: absolute;
+left: 22.11%;
+right: 22.22%;
+top: 6.44%;
+bottom: 6.44%;
+
+background: #E30A17;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 0%;
+bottom: 75.16%;
+
+background: #0F0303;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* vector */
+
+position: absolute;
+left: 22.11%;
+right: 22.22%;
+top: 6.44%;
+bottom: 6.44%;
+
+background: #E30A17;
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 20px;
+
+position: absolute;
+width: 310px;
+height: 157px;
+left: 33px;
+top: 515px;
+
+
+
+/* Group 16 */
+
+width: 310px;
+height: 39px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* transactions 1 */
+
+position: absolute;
+width: 256px;
+height: 37px;
+left: 54px;
+top: 1px;
+
+
+
+/* Netflix */
+
+position: absolute;
+width: 49px;
+height: 19px;
+left: 54px;
+top: 1px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Month subscription */
+
+position: absolute;
+width: 118px;
+height: 16px;
+left: 54px;
+top: 22px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+
+/* $12 */
+
+position: absolute;
+width: 27px;
+height: 19px;
+left: 283px;
+top: 1px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: right;
+
+/* Dark Purple */
+color: #363853;
+
+
+
+/* Group 12 */
+
+position: absolute;
+width: 39px;
+height: 39px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 0%;
+bottom: 75.16%;
+
+background: #0F0303;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* netflix */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 8px;
+top: 8px;
+
+
+
+/* vector */
+
+position: absolute;
+left: 53.7%;
+right: 22.12%;
+top: 6.51%;
+bottom: 6.44%;
+
+background: linear-gradient(212.32deg, #B20610 31.46%, #B20610 47%, #590004 92.16%);
+
+
+/* vector */
+
+position: absolute;
+left: 22.11%;
+right: 53.31%;
+top: 6.44%;
+bottom: 6.44%;
+
+background: linear-gradient(33.02deg, #B20610 31.89%, #B20610 48.63%, #590004 97.3%);
+
+
+/* vector */
+
+position: absolute;
+left: 22.11%;
+right: 22.22%;
+top: 6.44%;
+bottom: 6.44%;
+
+background: #E30A17;
+
+
+/* Group 15 */
+
+width: 310px;
+height: 39px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* transactions 2 */
+
+position: absolute;
+width: 256px;
+height: 37px;
+left: 54px;
+top: 60px;
+
+
+
+/* $10 */
+
+position: absolute;
+width: 27px;
+height: 19px;
+left: 283px;
+top: 60px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: right;
+
+color: #000000;
+
+
+
+/* Paypal */
+
+position: absolute;
+width: 50px;
+height: 19px;
+left: 54px;
+top: 60px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Tax */
+
+position: absolute;
+width: 22px;
+height: 16px;
+left: 54px;
+top: 81px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+
+/* Paypal logo */
+
+position: absolute;
+width: 39px;
+height: 39px;
+left: 0px;
+top: 59px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 37.58%;
+bottom: 37.58%;
+
+background: #4368C7;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* Union */
+
+position: absolute;
+width: 13.73px;
+height: 16.44px;
+left: 11.42px;
+top: 69.74px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 12.17px;
+height: 9.74px;
+left: 12.98px;
+top: 69.74px;
+
+background: #C4C4C4;
+border-radius: 0.811475px 4.46311px 4.46311px 0px;
+
+
+/* Rectangle 23 */
+
+position: absolute;
+width: 4.06px;
+height: 16.23px;
+left: 11.36px;
+top: 69.74px;
+
+background: #C4C4C4;
+border-radius: 0.811475px;
+transform: rotate(4.69deg);
+
+
+/* Union */
+
+position: absolute;
+width: 12.17px;
+height: 16.44px;
+left: 15.42px;
+top: 72.98px;
+
+background: rgba(104, 191, 240, 0.7);
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 10.55px;
+height: 9.74px;
+left: 17.04px;
+top: 72.98px;
+
+background: #C4C4C4;
+border-radius: 0.811475px 4.46311px 4.46311px 0px;
+
+
+/* Rectangle 23 */
+
+position: absolute;
+width: 4.06px;
+height: 16.23px;
+left: 15.35px;
+top: 72.98px;
+
+background: #C4C4C4;
+border-radius: 0.811475px;
+transform: rotate(4.69deg);
+
+
+/* Group 14 */
+
+width: 310px;
+height: 39px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* transactions 3 */
+
+position: absolute;
+width: 256px;
+height: 37px;
+left: 54px;
+top: 120px;
+
+
+
+/* Paylater */
+
+position: absolute;
+width: 62px;
+height: 19px;
+left: 54px;
+top: 120px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Buy item */
+
+position: absolute;
+width: 55px;
+height: 16px;
+left: 54px;
+top: 141px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+
+/* $2 */
+
+position: absolute;
+width: 20px;
+height: 19px;
+left: 290px;
+top: 120px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: right;
+
+color: #000000;
+
+
+
+/* Group 13 */
+
+position: absolute;
+width: 39px;
+height: 39px;
+left: 0px;
+top: 118px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 75.16%;
+bottom: 0%;
+
+/* Blue Sea */
+background: #24BEEF;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 19px;
+height: 16.55px;
+left: 10px;
+top: 130px;
+
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 19px;
+height: 14.71px;
+left: 10px;
+top: 131.84px;
+
+background: #FFFFFF;
+border-radius: 5.04744px;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 15.94px;
+height: 6.74px;
+left: 10px;
+top: 130px;
+
+background: #FFFFFF;
+border-radius: 4.03795px 2.01898px 3.28083px 0px;
+
+
+/* Vector 21 */
+
+position: absolute;
+width: 10.85px;
+height: 0px;
+left: 16.13px;
+top: 132.45px;
+
+/* Blue Sea */
+border: 1.22581px solid #24BEEF;
+
+
+/* Vector 22 */
+
+position: absolute;
+width: 0px;
+height: 1.45px;
+left: 24.32px;
+top: 137.75px;
+
+/* Blue Sea */
+border: 1.24057px solid #24BEEF;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 2.01px;
+height: 2.01px;
+left: 23.31px;
+top: 136.74px;
+
+background: #24BEEF;
+
+
+/* vuesax/bold/wallet-2 */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* vuesax/bold/wallet-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* wallet-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 70.3%;
+right: 8.33%;
+top: 41.46%;
+bottom: 41.46%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 12.61%;
+top: 14.58%;
+bottom: 14.58%;
+
+background: #FFFFFF;
+
+
+/* vuesax/linear/chart-2 */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* vuesax/linear/chart-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* chart-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 56.25%;
+right: 27.08%;
+top: 22.92%;
+bottom: 22.92%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 27.08%;
+right: 56.25%;
+top: 45.83%;
+bottom: 22.92%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+
+
+/* vuesax/linear/notification-bing */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* notification-bing */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 186px;
+top: 25px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.16%;
+right: 38.84%;
+top: 41.68%;
+bottom: 53.34%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 57.99%;
+right: 35.66%;
+top: 35.04%;
+bottom: 38.63%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 59.97%;
+right: 37.65%;
+top: 60.2%;
+bottom: 34.82%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 56.88%;
+right: 34.56%;
+top: 32.05%;
+bottom: 32.05%;
+
+opacity: 0;
+
+
+
+/* vuesax/linear/setting */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* vuesax/linear/setting */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* setting */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.79%;
+bottom: 8.79%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+
+
+
+/* Primary Navigation */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 25px 40px;
+gap: 45px;
+
+position: absolute;
+width: 327px;
+height: 78px;
+left: 24px;
+top: 684px;
+
+/* Dark Purple 1 */
+background: #2F1155;
+box-shadow: 0px 8px 12px rgba(39, 34, 70, 0.1);
+border-radius: 30px;
+
+
+/* vuesax/bold/wallet-2 */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* vuesax/bold/wallet-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* wallet-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+transform: rotate(-180deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 70.3%;
+right: 8.33%;
+top: 41.46%;
+bottom: 41.46%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 12.61%;
+top: 14.58%;
+bottom: 14.58%;
+
+background: #FFFFFF;
+
+
+/* vuesax/linear/chart-2 */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* vuesax/linear/chart-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* chart-2 */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 56.25%;
+right: 27.08%;
+top: 22.92%;
+bottom: 22.92%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 27.08%;
+right: 56.25%;
+top: 45.83%;
+bottom: 22.92%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+
+
+/* vuesax/linear/notification-bing */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* notification-bing */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 186px;
+top: 25px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.16%;
+right: 38.84%;
+top: 41.68%;
+bottom: 53.34%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 57.99%;
+right: 35.66%;
+top: 35.04%;
+bottom: 38.63%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 59.97%;
+right: 37.65%;
+top: 60.2%;
+bottom: 34.82%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 56.88%;
+right: 34.56%;
+top: 32.05%;
+bottom: 32.05%;
+
+opacity: 0;
+
+
+/* vuesax/linear/setting */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* vuesax/linear/setting */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* setting */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.79%;
+bottom: 8.79%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+opacity: 0;
+
+
+/* Union */
+
+position: absolute;
+width: 13.73px;
+height: 16.44px;
+left: 11.42px;
+top: 69.74px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 12.17px;
+height: 9.74px;
+left: 12.98px;
+top: 69.74px;
+
+background: #C4C4C4;
+border-radius: 0.811475px 4.46311px 4.46311px 0px;
+
+
+/* Rectangle 23 */
+
+position: absolute;
+width: 4.06px;
+height: 16.23px;
+left: 11.36px;
+top: 69.74px;
+
+background: #C4C4C4;
+border-radius: 0.811475px;
+transform: rotate(4.69deg);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 19px;
+height: 16.55px;
+left: 10px;
+top: 130px;
+
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 19px;
+height: 14.71px;
+left: 10px;
+top: 131.84px;
+
+background: #FFFFFF;
+border-radius: 5.04744px;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 15.94px;
+height: 6.74px;
+left: 10px;
+top: 130px;
+
+background: #FFFFFF;
+border-radius: 4.03795px 2.01898px 3.28083px 0px;
+
+
+/* Vector 21 */
+
+position: absolute;
+width: 10.85px;
+height: 0px;
+left: 16.13px;
+top: 132.45px;
+
+/* Blue Sea */
+border: 1.22581px solid #24BEEF;
+
+
+/* Vector 22 */
+
+position: absolute;
+width: 0px;
+height: 1.45px;
+left: 24.32px;
+top: 137.75px;
+
+/* Blue Sea */
+border: 1.24057px solid #24BEEF;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 2.01px;
+height: 2.01px;
+left: 23.31px;
+top: 136.74px;
+
+background: #24BEEF;
+
+
+/* Group 13 */
+
+position: absolute;
+width: 39px;
+height: 39px;
+left: 0px;
+top: 118px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 75.16%;
+bottom: 0%;
+
+/* Blue Sea */
+background: #24BEEF;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 19px;
+height: 16.55px;
+left: 10px;
+top: 130px;
+
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 19px;
+height: 14.71px;
+left: 10px;
+top: 131.84px;
+
+background: #FFFFFF;
+border-radius: 5.04744px;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 15.94px;
+height: 6.74px;
+left: 10px;
+top: 130px;
+
+background: #FFFFFF;
+border-radius: 4.03795px 2.01898px 3.28083px 0px;
+
+
+/* Vector 21 */
+
+position: absolute;
+width: 10.85px;
+height: 0px;
+left: 16.13px;
+top: 132.45px;
+
+/* Blue Sea */
+border: 1.22581px solid #24BEEF;
+
+
+/* Vector 22 */
+
+position: absolute;
+width: 0px;
+height: 1.45px;
+left: 24.32px;
+top: 137.75px;
+
+/* Blue Sea */
+border: 1.24057px solid #24BEEF;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 2.01px;
+height: 2.01px;
+left: 23.31px;
+top: 136.74px;
+
+background: #24BEEF;
+
+
+/* Month subscription */
+
+position: absolute;
+width: 118px;
+height: 16px;
+left: 54px;
+top: 22px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+/* Tax */
+
+position: absolute;
+width: 22px;
+height: 16px;
+left: 54px;
+top: 81px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+/* Buy item */
+
+position: absolute;
+width: 55px;
+height: 16px;
+left: 54px;
+top: 141px;
+
+/* Text S */
+font-family: 'Quicksand';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0.005em;
+
+/* Gray 4 */
+color: #BDBDBD;
+
+
+/* Group 13 */
+
+position: absolute;
+width: 39px;
+height: 39px;
+left: 0px;
+top: 118px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 87.42%;
+top: 75.16%;
+bottom: 0%;
+
+/* Blue Sea */
+background: #24BEEF;
+box-shadow: 0px 7.3125px 14.625px rgba(0, 0, 0, 0.08);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 19px;
+height: 16.55px;
+left: 10px;
+top: 130px;
+
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 19px;
+height: 14.71px;
+left: 10px;
+top: 131.84px;
+
+background: #FFFFFF;
+border-radius: 5.04744px;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 15.94px;
+height: 6.74px;
+left: 10px;
+top: 130px;
+
+background: #FFFFFF;
+border-radius: 4.03795px 2.01898px 3.28083px 0px;
+
+
+/* Vector 21 */
+
+position: absolute;
+width: 10.85px;
+height: 0px;
+left: 16.13px;
+top: 132.45px;
+
+/* Blue Sea */
+border: 1.22581px solid #24BEEF;
+
+
+/* Vector 22 */
+
+position: absolute;
+width: 0px;
+height: 1.45px;
+left: 24.32px;
+top: 137.75px;
+
+/* Blue Sea */
+border: 1.24057px solid #24BEEF;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 2.01px;
+height: 2.01px;
+left: 23.31px;
+top: 136.74px;
+
+background: #24BEEF;
+
+
+/* $12 */
+
+position: absolute;
+width: 27px;
+height: 19px;
+left: 283px;
+top: 1px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: right;
+
+/* Dark Purple */
+color: #363853;
+
+
+/* $10 */
+
+position: absolute;
+width: 27px;
+height: 19px;
+left: 283px;
+top: 60px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: right;
+
+color: #000000;
+
+
+/* $2 */
+
+position: absolute;
+width: 20px;
+height: 19px;
+left: 290px;
+top: 120px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: right;
+
+color: #000000;
+
+/* Paypal */
+
+position: absolute;
+width: 50px;
+height: 19px;
+left: 54px;
+top: 60px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Netflix */
+
+position: absolute;
+width: 49px;
+height: 19px;
+left: 54px;
+top: 1px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Paylater */
+
+position: absolute;
+width: 62px;
+height: 19px;
+left: 54px;
+top: 120px;
+
+font-family: 'Rubik';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: #000000;
+

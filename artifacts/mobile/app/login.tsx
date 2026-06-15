@@ -111,14 +111,18 @@ const styles = StyleSheet.create({
   heading: {
     fontFamily: "Rubik_500Medium",
     fontSize: 24,
-    lineHeight: 32,
+    lineHeight: 28,
     textAlign: "center",
+    letterSpacing: 0.12,
     color: "#2F1155",
     marginBottom: 32,
   },
   socialLabel: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
+    lineHeight: 16,
+    textAlign: "center",
+    letterSpacing: 0.065,
     color: "#BDBDBD",
     marginBottom: 12,
   },
@@ -195,16 +199,19 @@ const styles = StyleSheet.create({
   loginBtn: {
     backgroundColor: "#5B259F",
     borderRadius: 15,
-    height: 63,
     width: 193,
     alignItems: "center",
     justifyContent: "center",
+    paddingVertical: 20,
+    paddingHorizontal: 60,
     marginTop: 8,
     marginBottom: 20,
   },
   loginText: {
     fontFamily: "Quicksand_700Bold",
     fontSize: 18,
+    lineHeight: 22,
+    textAlign: "center",
     color: "#FFFFFF",
   },
   signupLink: {
@@ -213,10 +220,15 @@ const styles = StyleSheet.create({
   signupText: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
     color: "#BDBDBD",
   },
   signupHighlight: {
     color: "#5B259F",
     fontFamily: "Quicksand_700Bold",
+    fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
   },
 });
