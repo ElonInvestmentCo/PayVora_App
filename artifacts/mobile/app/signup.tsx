@@ -242,10 +242,15 @@ const styles = StyleSheet.create({
   loginText: {
     fontFamily: "Quicksand_500Medium",
     fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
     color: "#BDBDBD",
   },
   loginHighlight: {
     color: "#5B259F",
     fontFamily: "Quicksand_700Bold",
+    fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: 0.065,
   },
 });
